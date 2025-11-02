@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+    <id>TEC-2025-456</id>
+    <date>2025-11-02</date>
+    <customer>
+        <name>Tech Startup Inc</name>
+        <address>100 Silicon Valley Blvd, San Francisco, CA 94105</address>
+        <email>billing@techstartup.com</email>
+    </customer>
+    <items>
+        <item>
+            <description>MacBook Pro 16"</description>
+            <quantity>5</quantity>
+            <price>2499.00</price>
+        </item>
+        <item>
+            <description>USB-C Hub</description>
+            <quantity>5</quantity>
+            <price>79.99</price>
+        </item>
+        <item>
+            <description>Wireless Keyboard</description>
+            <quantity>5</quantity>
+            <price>129.00</price>
+        </item>
+        <item>
+            <description>Magic Mouse</description>
+            <quantity>5</quantity>
+            <price>79.00</price>
+        </item>
+        <item>
+            <description>27" Monitor</description>
+            <quantity>10</quantity>
+            <price>449.99</price>
+        </item>
+    </items>
+    <total>17993.90</total>
+</invoice>

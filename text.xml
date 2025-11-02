@@ -1,0 +1,23 @@
+
+<invoice>
+    <id>12345</id>
+    <date>2025-11-01</date>
+    <customer>
+        <name>John Doe</name>
+        <address>123 Main Street, Cityville</address>
+        <email>john.doe@example.com</email>
+    </customer>
+    <items>
+        <item>
+            <description>Widget A</description>
+            <quantity>2</quantity>
+            <price>50.00</price>
+        </item>
+        <item>
+            <description>Gadget B</description>
+            <quantity>1</quantity>
+            <price>100.00</price>
+        </item>
+    </items>
+    <total>200.00</total>
+</invoice>

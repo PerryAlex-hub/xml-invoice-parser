@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<invoice>
+    <id>REST-889</id>
+    <date>2025-10-28</date>
+    <customer>
+        <name>The Golden Spoon Restaurant</name>
+        <address>45 Culinary Street, New York, NY 10001</address>
+        <email>orders@goldenspoon.com</email>
+    </customer>
+    <items>
+        <item>
+            <description>Fresh Salmon (per lb)</description>
+            <quantity>50</quantity>
+            <price>18.50</price>
+        </item>
+        <item>
+            <description>Organic Vegetables Box</description>
+            <quantity>10</quantity>
+            <price>35.00</price>
+        </item>
+        <item>
+            <description>Premium Olive Oil (1L)</description>
+            <quantity>12</quantity>
+            <price>22.99</price>
+        </item>
+        <item>
+            <description>Artisan Bread (Dozen)</description>
+            <quantity>8</quantity>
+            <price>28.00</price>
+        </item>
+    </items>
+    <total>1499.88</total>
+</invoice>
