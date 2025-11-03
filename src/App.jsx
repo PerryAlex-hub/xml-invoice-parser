@@ -34,6 +34,7 @@ function App() {
     reader.onload = (e) => {
       try {
         const xmlString = e.target.result;
+        console.log(e.target.result)
         const parsedData = parseInvoiceXML(xmlString);
         setInvoiceData(parsedData);
       } catch (err) {
